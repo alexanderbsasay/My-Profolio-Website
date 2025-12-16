@@ -1,0 +1,176 @@
+
+/* --- Variables and Base Styles --- */
+:root {
+    --primary-color: #007bff; /* A standard blue for primary color */
+    --light-bg: #f8f9fa;
+    --dark-bg: #343a40;
+}
+
+body {
+    font-family: sans-serif; /* Use a common sans-serif font */
+    color: #333;
+    line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 700;
+}
+
+.text-primary {
+    color: var(--primary-color) !important;
+}
+
+.bg-primary {
+    background-color: var(--primary-color) !important;
+}
+
+.bg-light {
+    background-color: var(--light-bg) !important;
+}
+
+.btn-primary {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+    transition: background-color 0.3s, border-color 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #0056b3;
+    border-color: #0056b3;
+}
+
+/* --- Navigation Bar --- */
+#navbar-top .navbar-brand {
+    font-size: 1.5rem;
+    color: #333;
+}
+
+#navbar-top .nav-link {
+    color: #333;
+    transition: color 0.3s;
+}
+
+#navbar-top .nav-link:hover {
+    color: var(--primary-color);
+}
+
+/* --- Hero Section Styling --- */
+#hero {
+    padding-top: 5rem !important;
+    padding-bottom: 5rem !important;
+}
+
+.hero-images {
+    width: 350px; /* Base size for mobile/small screen */
+    height: 400px;
+    margin: 0 auto;
+}
+
+.hero-img-1 {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-top-right-radius: 65px;
+    border-bottom-right-radius: 65px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+.hero-img-2 {
+    width: 150px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 15px;
+    top: 50%;
+    left: -20%;
+    z-index: 10;
+}
+
+.blue-text {
+    color: #007bff;
+}
+section[id] {
+    scroll-margin-top: 80px;
+}
+ /* Desktop Adjustments for Hero  */
+@media (min-width: 992px) {
+    #hero {
+        padding-top: 8rem !important;
+        padding-bottom: 8rem !important;
+    }
+    
+    .hero-images {
+        width: 400px; /* Larger size for desktop */
+        height: 550px;
+    }
+    
+    .hero-img-2 {
+        width: 200px;
+        height: 250px;
+        top: 55%;
+        left: -10%;
+    }
+}
+
+/* --- Skills, Experience, Education Blocks --- */
+.experience-block{
+    background-color: white;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+    padding: 20px;
+    border-radius: 15px;
+}
+
+.education-block{
+    background-color: white;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+    padding: 20px;
+    border-radius: 15px;
+}
+
+.experience-block, .education-block {
+    padding-left: 15px;
+}
+
+.experience-block ul, .education-block ul {
+    padding-left: 0;
+}
+
+.experience-block li, .education-block li {
+    position: relative;
+    padding-left: 1.5rem;
+    margin-bottom: 0.25rem;
+}
+
+/* Custom list bullet for Experience/Education */
+.experience-block li::before {
+    content: "\2022"; /* Bullet point */
+    color: var(--primary-color);
+    font-weight: bold;
+    display: inline-block;
+    width: 1em;
+    margin-left: -1em;
+}
+
+/* --- Project Card Styling --- */
+.card {
+    border: 1px solid #ddd;
+    border-radius: 10px;
+}
+
+.view-project-link i {
+    transition: transform 0.3s;
+}
+
+.view-project-link:hover i {
+    transform: translateX(5px);
+}
+
+/* --- Contact Section --- */
+#connect .list-unstyled li i {
+    width: 20px; /* Ensure icons align properly */
+    text-align: center;
+}
+
+/* --- Footer --- */
+footer {
+    background-color: var(--dark-bg) !important;
+}
